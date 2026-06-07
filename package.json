@@ -1,0 +1,10 @@
+{
+  "name": "entertainment",
+  "private": true,
+  "scripts": {
+    "firebase:login": "npx firebase-tools login",
+    "firebase:use": "npx firebase-tools use --add",
+    "deploy": "npx firebase-tools deploy --only hosting",
+    "ship": "bash ./scripts/ship.sh"
+  }
+}
